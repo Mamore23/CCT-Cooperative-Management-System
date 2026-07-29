@@ -1,0 +1,387 @@
+{
+  "users": [
+    {
+      "id": "u_admin",
+      "email": "admin@coop.com",
+      "passwordHash": "$2b$10$oW1zTokUO6.jp3dnBJOiKOLz86v.aDe/h0rAatc9UtfqZ4MEewQ/m",
+      "role": "ADMIN",
+      "createdAt": "2026-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "u_staff",
+      "email": "staff@coop.com",
+      "passwordHash": "$2b$10$Njz1LcaWdAqrqmut89mcqu.i0IBzCSbPtt26q7FUk5FIYOxi9WRwW",
+      "role": "STAFF",
+      "createdAt": "2026-01-02T09:00:00.000Z"
+    },
+    {
+      "id": "u_member1",
+      "email": "member@coop.com",
+      "passwordHash": "$2b$10$gXHrEpYmFuJdZRpbZAEZgeDebDWwehQsero.RZf2LGfzS7MWmFx26",
+      "role": "MEMBER",
+      "createdAt": "2026-01-03T10:00:00.000Z"
+    },
+    {
+      "id": "u_member2",
+      "email": "pending@coop.com",
+      "passwordHash": "$2b$10$wPv57.xKGoD1fPHi/fvLGu6qFQ1IxYpYHOHYXGAonM26Lae40l0oq",
+      "role": "MEMBER",
+      "createdAt": "2026-01-10T14:30:00.000Z"
+    }
+  ],
+  "members": [
+    {
+      "id": "u_member1",
+      "email": "member@coop.com",
+      "fullName": "John Doe",
+      "phone": "+1 (555) 123-4567",
+      "status": "ACTIVE",
+      "shareCapital": 50000,
+      "regularSavings": 25000,
+      "timeDeposits": 100000,
+      "dividendsEarned": 4500,
+      "createdAt": "2026-01-03T10:00:00.000Z"
+    },
+    {
+      "id": "u_member2",
+      "email": "pending@coop.com",
+      "fullName": "Jane Smith",
+      "phone": "+1 (555) 987-6543",
+      "status": "PENDING",
+      "shareCapital": 10000,
+      "regularSavings": 0,
+      "timeDeposits": 0,
+      "dividendsEarned": 0,
+      "createdAt": "2026-01-10T14:30:00.000Z",
+      "address": "456 Rizal Ave, Sampaloc, Manila",
+      "birthdate": "1994-08-15",
+      "gender": "Female",
+      "civilStatus": "Single",
+      "emergencyContact": "Robert Smith (+1 555-888-9999)",
+      "occupation": "Financial Analyst",
+      "monthlyIncome": 45000,
+      "govIdUrl": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"250\" viewBox=\"0 0 400 250\"><rect width=\"400\" height=\"250\" rx=\"16\" fill=\"%230f172a\"/><rect x=\"12\" y=\"12\" width=\"376\" height=\"226\" rx=\"12\" fill=\"%231e293b\" stroke=\"%23334155\" stroke-width=\"2\"/><rect x=\"25\" y=\"25\" width=\"70\" height=\"90\" rx=\"8\" fill=\"%2338bdf8\"/><circle cx=\"60\" cy=\"55\" r=\"18\" fill=\"%23f8fafc\"/><path d=\"M40 95 C40 80, 80 80, 80 95\" fill=\"%23f8fafc\"/><text x=\"110\" y=\"45\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"15\" fill=\"%23ffffff\">PHILIPPINES NATIONAL ID</text><text x=\"110\" y=\"65\" font-family=\"sans-serif\" font-weight=\"600\" font-size=\"11\" fill=\"%2338bdf8\">GOVERNMENT VERIFIED ID CARD</text><text x=\"110\" y=\"95\" font-family=\"sans-serif\" font-size=\"10\" fill=\"%2394a3b8\">CRN / ID NO.</text><text x=\"110\" y=\"110\" font-family=\"monospace\" font-weight=\"bold\" font-size=\"13\" fill=\"%23f8fafc\">7842-9102-4431-8901</text><text x=\"25\" y=\"145\" font-family=\"sans-serif\" font-size=\"10\" fill=\"%2394a3b8\">NAME</text><text x=\"25\" y=\"162\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"14\" fill=\"%23ffffff\">SMITH, JANE MARIE</text><text x=\"25\" y=\"190\" font-family=\"sans-serif\" font-size=\"10\" fill=\"%2394a3b8\">DOB: 1994-08-15</text><text x=\"180\" y=\"190\" font-family=\"sans-serif\" font-size=\"10\" fill=\"%2338bdf8\">VALID GOV IDENTIFICATION</text></svg>",
+      "govIdFileName": "jane_smith_philsys_id.svg",
+      "selfieUrl": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"300\" viewBox=\"0 0 400 300\"><rect width=\"400\" height=\"300\" rx=\"16\" fill=\"%230f172a\"/><rect x=\"12\" y=\"12\" width=\"376\" height=\"276\" rx=\"12\" fill=\"%231e293b\" stroke=\"%2338bdf8\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"110\" r=\"45\" fill=\"%2338bdf8\"/><path d=\"M140 210 C140 160, 260 160, 260 210\" fill=\"%2338bdf8\"/><rect x=\"110\" y=\"220\" width=\"180\" height=\"36\" rx=\"8\" fill=\"%230284c7\"/><text x=\"200\" y=\"243\" font-family=\"monospace\" font-weight=\"bold\" font-size=\"11\" fill=\"%23ffffff\" text-anchor=\"middle\">VERIFICATION SELFIE</text><text x=\"200\" y=\"275\" font-family=\"sans-serif\" font-size=\"11\" fill=\"%2338bdf8\" text-anchor=\"middle\">Live Identity Match Photo</text></svg>",
+      "selfieFileName": "jane_smith_selfie.svg",
+      "supportingDocUrl": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"300\" viewBox=\"0 0 400 300\"><rect width=\"400\" height=\"300\" rx=\"16\" fill=\"%230f172a\"/><rect x=\"12\" y=\"12\" width=\"376\" height=\"276\" rx=\"12\" fill=\"%231e293b\" stroke=\"%2310b981\" stroke-width=\"2\"/><text x=\"200\" y=\"50\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"14\" fill=\"%23ffffff\" text-anchor=\"middle\">PROOF OF MONTHLY INCOME</text><text x=\"200\" y=\"80\" font-family=\"monospace\" font-size=\"11\" fill=\"%2310b981\" text-anchor=\"middle\">Certificate of Employment & Payslip</text><text x=\"50\" y=\"130\" font-family=\"sans-serif\" font-size=\"11\" fill=\"%2394a3b8\">Employee Name: Jane Marie Smith</text><text x=\"50\" y=\"160\" font-family=\"sans-serif\" font-size=\"11\" fill=\"%2394a3b8\">Position: Financial Analyst</text><text x=\"50\" y=\"190\" font-family=\"sans-serif\" font-size=\"11\" fill=\"%2394a3b8\">Gross Monthly Income: P45,000.00</text><text x=\"50\" y=\"220\" font-family=\"sans-serif\" font-size=\"11\" fill=\"%2310b981\">Employer: Metro Financial Inc.</text></svg>",
+      "supportingDocFileName": "jane_smith_income_proof.svg"
+    }
+  ],
+  "staff": [
+    {
+      "id": "u_staff",
+      "email": "staff@coop.com",
+      "fullName": "Alice Johnson",
+      "phone": "+1 (555) 444-5555",
+      "status": "ACTIVE",
+      "createdAt": "2026-01-02T09:00:00.000Z"
+    }
+  ],
+  "loanTypes": [
+    {
+      "id": "lt_1",
+      "name": "Regular Loan",
+      "interestRate": 0.06,
+      "maxDurationMonths": 24,
+      "minAmount": 5000,
+      "maxAmount": 150000,
+      "requiredDocuments": [
+        "PROMISSORY_NOTE",
+        "INCOME_PROOF"
+      ]
+    },
+    {
+      "id": "lt_2",
+      "name": "Emergency Loan",
+      "interestRate": 0.02,
+      "maxDurationMonths": 12,
+      "minAmount": 1000,
+      "maxAmount": 30000,
+      "requiredDocuments": [
+        "BRGY_CERT_OR_CALAMITY_PROOF"
+      ]
+    },
+    {
+      "id": "lt_3",
+      "name": "Share Capital Loan",
+      "interestRate": 0.04,
+      "maxDurationMonths": 36,
+      "minAmount": 10000,
+      "maxAmount": 500000,
+      "requiredDocuments": [
+        "PROMISSORY_NOTE"
+      ]
+    },
+    {
+      "id": "lt_4",
+      "name": "Appliance Loan",
+      "interestRate": 0.05,
+      "maxDurationMonths": 18,
+      "minAmount": 5000,
+      "maxAmount": 75000,
+      "requiredDocuments": [
+        "QUOTATION",
+        "INCOME_PROOF"
+      ]
+    },
+    {
+      "id": "lt_5",
+      "name": "Educational Loan",
+      "interestRate": 0.03,
+      "maxDurationMonths": 12,
+      "minAmount": 5000,
+      "maxAmount": 50000,
+      "requiredDocuments": [
+        "SCHOOL_ASSESSMENT",
+        "PROMISSORY_NOTE"
+      ]
+    },
+    {
+      "id": "lt_6",
+      "name": "Salary Loan",
+      "interestRate": 0.04,
+      "maxDurationMonths": 12,
+      "minAmount": 5000,
+      "maxAmount": 100000,
+      "requiredDocuments": [
+        "PAYSLIP",
+        "CERTIFICATE_OF_EMPLOYMENT"
+      ]
+    }
+  ],
+  "loanApplications": [],
+  "loans": [],
+  "loanPayments": [],
+  "dividendPeriods": [],
+  "memberDividends": [],
+  "transactions": [
+    {
+      "id": "tx_1",
+      "memberId": "u_member1",
+      "memberName": "John Doe",
+      "type": "DEPOSIT",
+      "amount": 50000,
+      "description": "Initial Share Capital Deposit",
+      "processedBy": "Admin",
+      "createdAt": "2026-01-03T10:15:00.000Z"
+    },
+    {
+      "id": "tx_2",
+      "memberId": "u_member1",
+      "memberName": "John Doe",
+      "type": "DEPOSIT",
+      "amount": 25000,
+      "description": "Regular Savings Deposit",
+      "processedBy": "Admin",
+      "createdAt": "2026-01-03T10:20:00.000Z"
+    },
+    {
+      "id": "tx_3",
+      "memberId": "u_member1",
+      "memberName": "John Doe",
+      "type": "DEPOSIT",
+      "amount": 100000,
+      "description": "12-Month Time Deposit",
+      "processedBy": "Admin",
+      "createdAt": "2026-01-04T11:00:00.000Z"
+    },
+    {
+      "id": "tx_4",
+      "memberId": "u_member2",
+      "memberName": "Jane Smith",
+      "type": "DEPOSIT",
+      "amount": 10000,
+      "description": "Initial Share Capital Commitment",
+      "processedBy": "System",
+      "createdAt": "2026-01-10T14:30:00.000Z"
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "inq_1",
+      "memberId": "u_member1",
+      "memberName": "John Doe",
+      "subject": "Time Deposit Interest Rate Inquiry",
+      "message": "Hello, what is the current rate of return on a 12-month time deposit?",
+      "status": "RESOLVED",
+      "createdAt": "2026-02-01T10:00:00.000Z"
+    },
+    {
+      "id": "inq_2",
+      "memberId": "u_member1",
+      "memberName": "John Doe",
+      "subject": "Loan Restructuring Inquiry",
+      "message": "Hello, can I extend my current active loan for another 6 months?",
+      "status": "OPEN",
+      "createdAt": "2026-07-15T15:00:00.000Z"
+    }
+  ],
+  "inquiryReplies": [
+    {
+      "id": "rep_1",
+      "inquiryId": "inq_1",
+      "senderId": "u_staff",
+      "senderName": "Alice Johnson",
+      "senderRole": "STAFF",
+      "message": "Hi John! Our current 12-month Time Deposit rate is 5.5% per annum, credited at maturity.",
+      "createdAt": "2026-02-01T14:30:00.000Z"
+    }
+  ],
+  "notifications": [],
+  "auditLogs": [
+    {
+      "id": "log_5yk21zame",
+      "userId": "u_admin",
+      "userEmail": "admin@coop.com",
+      "userRole": "ADMIN",
+      "action": "USER_LOGIN",
+      "details": "Successfully logged in to the system.",
+      "createdAt": "2026-07-29T03:49:36.415Z"
+    },
+    {
+      "id": "log_1",
+      "userId": "u_admin",
+      "userEmail": "admin@coop.com",
+      "userRole": "ADMIN",
+      "action": "SYSTEM_INITIALIZATION",
+      "details": "Initial cooperative database seeded successfully.",
+      "createdAt": "2026-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "log_2",
+      "userId": "u_admin",
+      "userEmail": "admin@coop.com",
+      "userRole": "ADMIN",
+      "action": "CREATE_STAFF_ACCOUNT",
+      "details": "Created staff account for Alice Johnson (staff@coop.com)",
+      "createdAt": "2026-01-02T09:10:00.000Z"
+    },
+    {
+      "id": "log_3",
+      "userId": "u_member1",
+      "userEmail": "member@coop.com",
+      "userRole": "MEMBER",
+      "action": "ONLINE_MEMBER_REGISTRATION",
+      "details": "Member John Doe registered online and was auto-activated for demo.",
+      "createdAt": "2026-01-03T10:00:00.000Z"
+    }
+  ],
+  "systemSettings": {
+    "cooperativeName": "CCT Cooperative",
+    "contactEmail": "support@alliancecoop.org",
+    "contactPhone": "+1 (555) 019-2834",
+    "smsNotificationsEnabled": true,
+    "dividendAllocationRate": 70,
+    "cdaRegNo": "CDA-REG-98765-PH",
+    "tin": "008-123-456-000",
+    "address": "123 Cooperative Blvd, Quezon City, Metro Manila, Philippines",
+    "fiscalYear": "2026",
+    "dividendRate": 0.08,
+    "minimumShareCapital": 10000,
+    "gcashConfig": {
+      "enabled": true,
+      "accountName": "CCT COOPERATIVE INC.",
+      "mobileNumber": "0917-888-2288",
+      "qrCodeUrl": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"300\" viewBox=\"0 0 300 300\"><rect width=\"300\" height=\"300\" fill=\"%230052cc\"/><rect x=\"18\" y=\"18\" width=\"264\" height=\"264\" rx=\"20\" fill=\"white\"/><text x=\"150\" y=\"52\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"20\" fill=\"%230052cc\" text-anchor=\"middle\">GCash QR Payment</text><text x=\"150\" y=\"72\" font-family=\"sans-serif\" font-weight=\"600\" font-size=\"12\" fill=\"%23444444\" text-anchor=\"middle\">CCT COOPERATIVE INC.</text><rect x=\"45\" y=\"85\" width=\"210\" height=\"155\" rx=\"12\" fill=\"%23f0f4ff\" stroke=\"%230052cc\" stroke-width=\"2\"/><g fill=\"%230052cc\"><rect x=\"60\" y=\"100\" width=\"45\" height=\"45\"/><rect x=\"70\" y=\"110\" width=\"25\" height=\"25\" fill=\"white\"/><rect x=\"195\" y=\"100\" width=\"45\" height=\"45\"/><rect x=\"205\" y=\"110\" width=\"25\" height=\"25\" fill=\"white\"/><rect x=\"60\" y=\"180\" width=\"45\" height=\"45\"/><rect x=\"70\" y=\"190\" width=\"25\" height=\"25\" fill=\"white\"/><rect x=\"120\" y=\"100\" width=\"15\" height=\"15\"/><rect x=\"145\" y=\"100\" width=\"15\" height=\"15\"/><rect x=\"165\" y=\"100\" width=\"15\" height=\"15\"/><rect x=\"120\" y=\"125\" width=\"30\" height=\"20\"/><rect x=\"160\" y=\"125\" width=\"20\" height=\"20\"/><rect x=\"115\" y=\"152\" width=\"70\" height=\"20\"/><rect x=\"120\" y=\"180\" width=\"20\" height=\"30\"/><rect x=\"150\" y=\"180\" width=\"35\" height=\"15\"/><rect x=\"195\" y=\"180\" width=\"20\" height=\"35\"/><rect x=\"220\" y=\"195\" width=\"15\" height=\"20\"/></g><text x=\"150\" y=\"262\" font-family=\"monospace\" font-weight=\"bold\" font-size=\"14\" fill=\"%230052cc\" text-anchor=\"middle\">0917-888-2288</text><text x=\"150\" y=\"278\" font-family=\"sans-serif\" font-size=\"10\" fill=\"%23666666\" text-anchor=\"middle\">Scan with GCash App</text></svg>",
+      "instructions": "1. Open GCash app and tap \"QR\" or \"Send Money\".\n2. Scan this QR Code or send directly to 0917-888-2288.\n3. Input the exact Amount Due and Payment Reference Number.\n4. Take a screenshot or save the GCash transaction receipt.\n5. Upload the proof of payment file below and enter your 13-digit GCash Reference Number."
+    }
+  },
+  "smsNotifications": [],
+  "smsTemplates": [
+    {
+      "id": "tmpl_loan_7d",
+      "name": "Loan Payment Reminder (7 Days)",
+      "category": "LOAN_DUE",
+      "content": "Dear {{Member Name}}, friendly reminder that your loan {{Loan Number}} payment of ₱{{Amount Due}} is due on {{Due Date}}. Ref: {{Payment Reference}}. Thank you for paying on time!",
+      "isDefault": true,
+      "createdAt": "2026-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "tmpl_loan_3d",
+      "name": "Loan Payment Reminder (3 Days)",
+      "category": "LOAN_DUE",
+      "content": "Dear {{Member Name}}, your loan {{Loan Number}} amortization of ₱{{Amount Due}} is due in 3 days on {{Due Date}}. Please ensure your savings or payment channel is ready.",
+      "isDefault": true,
+      "createdAt": "2026-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "tmpl_loan_1d",
+      "name": "Loan Payment Reminder (1 Day)",
+      "category": "LOAN_DUE",
+      "content": "URGENT: Dear {{Member Name}}, your loan {{Loan Number}} payment of ₱{{Amount Due}} is due TOMORROW, {{Due Date}}. Pay early to maintain good standing.",
+      "isDefault": true,
+      "createdAt": "2026-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "tmpl_loan_0d",
+      "name": "Loan Payment Due Today Notice",
+      "category": "LOAN_DUE",
+      "content": "Dear {{Member Name}}, your loan {{Loan Number}} amortization of ₱{{Amount Due}} is due TODAY, {{Due Date}}. Ref: {{Payment Reference}}. Please settle your balance promptly.",
+      "isDefault": true,
+      "createdAt": "2026-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "tmpl_loan_overdue",
+      "name": "Loan Payment Overdue Alert",
+      "category": "LOAN_DUE",
+      "content": "OVERDUE NOTICE: Dear {{Member Name}}, your loan {{Loan Number}} payment of ₱{{Amount Due}} was due on {{Due Date}} and is now overdue. Please pay immediately to prevent penalty charges.",
+      "isDefault": true,
+      "createdAt": "2026-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "tmpl_savings_due",
+      "name": "Monthly Regular Savings Deposit Reminder",
+      "category": "SAVINGS_DUE",
+      "content": "Dear {{Member Name}} (Member #{{Member Number}}), your monthly regular savings deposit of ₱{{Amount Due}} is due on {{Due Date}}. Keep building your equity with CCT Cooperative!",
+      "isDefault": true,
+      "createdAt": "2026-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "tmpl_share_capital",
+      "name": "Share Capital Contribution Call",
+      "category": "SHARE_CAPITAL_DUE",
+      "content": "Dear {{Member Name}}, your scheduled share capital subscription payment of ₱{{Amount Due}} is due on {{Due Date}}. Strengthening your capital increases your annual dividend share.",
+      "isDefault": true,
+      "createdAt": "2026-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "tmpl_time_deposit",
+      "name": "Time Deposit Maturity Notice",
+      "category": "TIME_DEPOSIT_MATURITY",
+      "content": "Good news {{Member Name}}! Your Time Deposit placement {{Payment Reference}} of ₱{{Amount Due}} matures on {{Due Date}}. Please visit our branch or contact staff for rollover options.",
+      "isDefault": true,
+      "createdAt": "2026-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "tmpl_announcement",
+      "name": "General Member Broadcast Announcement",
+      "category": "BULK_ANNOUNCEMENT",
+      "content": "CCT Cooperative Update: Dear {{Member Name}}, please be advised of our upcoming General Assembly and dividend distribution schedule. Thank you for your continued patronship!",
+      "isDefault": true,
+      "createdAt": "2026-01-01T08:00:00.000Z"
+    }
+  ],
+  "smsGatewaySettings": {
+    "activeGateway": "Twilio",
+    "twilioAccountSid": "",
+    "twilioAuthToken": "",
+    "twilioFromNumber": "+15550192834",
+    "semaphoreApiKey": "",
+    "semaphoreSenderName": "ALLIANCE_COOP",
+    "vonageApiKey": "",
+    "vonageApiSecret": "",
+    "vonageFrom": "AllianceCoop",
+    "customEndpointUrl": "",
+    "customApiKey": "",
+    "autoRemindersEnabled": true,
+    "scheduleOffsetDays": [
+      7,
+      3,
+      1,
+      0,
+      -1
+    ]
+  },
+  "memberDocuments": []
+}
